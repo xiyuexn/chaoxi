@@ -1,0 +1,3 @@
+# Preserve the source snapshot byte-for-byte (the snapshot contains both LF and CRLF files).
+* -text
+*.zip binary

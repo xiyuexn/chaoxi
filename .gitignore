@@ -1,0 +1,23 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material and packaged binaries
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.apks
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

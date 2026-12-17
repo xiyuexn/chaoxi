@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+    id 'org.jetbrains.kotlin.android' version '2.0.21'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.0.21'
+}
+android {
+    namespace 'com.xiyue.aichatpractice'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.xiyue.aichatpractice'
+        minSdk 26
+        targetSdk 35
+        versionCode 21
+        versionName '1.2.2'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlin { jvmToolchain(17) }
+    buildFeatures { compose true; buildConfig true }
+}
+dependencies {
+    implementation 'androidx.activity:activity-compose:1.9.3'
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'com.google.code.gson:gson:2.10.1'
+    implementation platform('androidx.compose:compose-bom:2024.10.01')
+    implementation 'androidx.compose.foundation:foundation'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
+}
